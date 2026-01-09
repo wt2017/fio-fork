@@ -1,0 +1,9 @@
+export CC=aarch64-linux-gnu-gcc
+export AR=aarch64-linux-gnu-ar
+
+./configure --cpu=aarch64 \
+            --cc=$CC \
+            --disable-native \
+            --prefix=$PWD/install-arm64
+
+make -j$(nproc) && make install
